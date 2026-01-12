@@ -22,13 +22,20 @@ And set the variables for the Sentry config:
 
 ## Build and Reproduce
 
+Build the project:
+
+```bash
+npm run build
+```
+
+and run the Cloudflare preview:
+
+```bash
+npm run preview:cf
+```
+
 Locally preview production build:
 
 - http://localhost:8787/api/error-endpoint
-
-```bash
-# npm
-npm run preview:cf
-```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
